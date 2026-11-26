@@ -2,7 +2,7 @@ import { GraduationCap, Award, ExternalLink, Download } from "lucide-react";
 
 function Learning() {
     // Replace with your actual resume link
-    const resumeLink = "https://drive.google.com/file/d/1lb4rUOYsJzo3fATtQ5WvByqtiQNxJyvp/view?usp=sharing";
+    const resumeLink = "https://drive.google.com/file/d/1bu0Z2fU_G12eFCHRhd22tl_vULEbhLhU/view?usp=drive_link";
     const academicRecords = [
         {
             institution: "Saveetha School Of Engineering, Thandalam",
@@ -62,7 +62,7 @@ function Learning() {
                 <h1 className="text-3xl sm:text-4xl md:text-5xl font-bold tracking-wide">
                     <span className="glitch" data-text="My Learning">My Learning</span>
                 </h1>
-                
+
                 {/* Download Resume Button */}
                 <a
                     href={resumeLink}

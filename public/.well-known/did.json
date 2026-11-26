@@ -1,0 +1,39 @@
+{
+  "id": "did:web:mdbasil.me",
+  "service": [
+    {
+      "id": "did:web:mdbasil.me#linked-domain",
+      "type": "LinkedDomains",
+      "serviceEndpoint": "https://mdbasil.me"
+    }
+  ],
+  "@context": [
+    "https://www.w3.org/ns/did/v1",
+    "https://w3id.org/security/suites/jws-2020/v1"
+  ],
+  "controller": "did:web:mdbasil.me",
+  "authentication": [
+    "did:web:mdbasil.me#key-1"
+  ],
+  "assertionMethod": [
+    "did:web:mdbasil.me#key-1"
+  ],
+  "verificationMethod": [
+    {
+      "id": "did:web:mdbasil.me#key-1",
+      "type": "JsonWebKey2020",
+      "controller": "did:web:mdbasil.me",
+      "publicKeyJwk": {
+        "x": "HPPQAP6mvnz1Xh4gud29rhuAO347AoJiMPKs9kO1g54",
+        "crv": "Ed25519",
+        "kty": "OKP"
+      }
+    }
+  ],
+  "capabilityDelegation": [
+    "did:web:mdbasil.me#key-1"
+  ],
+  "capabilityInvocation": [
+    "did:web:mdbasil.me#key-1"
+  ]
+}
